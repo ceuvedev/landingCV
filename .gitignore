@@ -1,0 +1,12 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Agent working state (transient) - .omo/plans/ stays tracked as documentation
+.omo/boulder.json
+.omo/doneclaim.json
+.omo/drafts/
+.omo/evidence/
+.omo/notepads/
+.omo/run-continuation/
+.omo/ulw-execute/
